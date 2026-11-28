@@ -1,0 +1,10 @@
+{
+  "schema": "nebula-deletion-certificate-envelope-v1",
+  "payload_sha256": "2cba8fc5823f1a8d106acd18ae471aa892ba46c2e5d5fa5b489e8be00a051686",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "d520357050393a46",
+    "sig_hex": "482e9a708eb99ac0870c5372fa074cfe7bc80452efdb769a1d531a7c8554c27df9767c430047ab0806b4e7bc18fade880a07d763db9af05179d8cff64f007d0b"
+  },
+  "verify": "python3 deletion_certificate.py verify evidence/deletion_cert/envelope.json"
+}

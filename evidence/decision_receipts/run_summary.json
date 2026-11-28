@@ -1,0 +1,45 @@
+{
+ "schema": "ultrasafe-decision-receipt-run/v1",
+ "model": {
+  "type": "logistic regression, deterministic",
+  "seed": 20261128,
+  "train_accuracy": 0.985,
+  "n_train": 400,
+  "features": [
+   "income_k",
+   "debt_to_income",
+   "delinquencies_12m",
+   "tenure_years",
+   "utilisation"
+  ]
+ },
+ "cases": [
+  {
+   "case": 3,
+   "decision": "decline",
+   "p": 0.5685,
+   "top": "utilisation",
+   "intervention": "PASS",
+   "file": "/home/ubuntu/ultrasafe-license/redo/evidence/decision_receipts/decision_3.json"
+  },
+  {
+   "case": 17,
+   "decision": "approve",
+   "p": 0.0,
+   "top": "delinquencies_12m",
+   "intervention": "PASS",
+   "file": "/home/ubuntu/ultrasafe-license/redo/evidence/decision_receipts/decision_17.json"
+  },
+  {
+   "case": 42,
+   "decision": "approve",
+   "p": 0.13,
+   "top": "income_k",
+   "intervention": "PASS",
+   "file": "/home/ubuntu/ultrasafe-license/redo/evidence/decision_receipts/decision_42.json"
+  }
+ ],
+ "verdict": "PASS",
+ "ran_utc": "2026-11-28T22:47:42Z",
+ "signing": "Ed25519 per receipt, public key embedded in each envelope"
+}

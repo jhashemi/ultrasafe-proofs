@@ -1,0 +1,17 @@
+{
+ "schema": "ultrasafe-restore-replay/v1",
+ "repo": "jhashemi/fwsp-models",
+ "path": "qwen38fn/20260927-fixed/model.safetensors",
+ "manifest_sha256": "59d33bc1906baf4f00c24f481e51c00605d82990e4e977ff97d2311508c8b68d",
+ "checkpoint_sha256_expected": "07ec8c101796056cacd4ca5019ba25d5254bae01de3e5021c28d53b5dcd3285a",
+ "checkpoint_sha256_observed": "07ec8c101796056cacd4ca5019ba25d5254bae01de3e5021c28d53b5dcd3285a",
+ "checkpoint_match": true,
+ "header_sha256_match": true,
+ "tensors_checked": 1157,
+ "tensors_expected": 1157,
+ "tensor_mismatches": [],
+ "bytes_hashed": 14424938240,
+ "elapsed_s": 51.9,
+ "verdict": "PASS",
+ "ran_utc": "2026-11-28T22:54:54Z"
+}

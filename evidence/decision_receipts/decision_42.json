@@ -1,0 +1,76 @@
+{
+ "payload": {
+  "schema": "ultrasafe-decision-receipt/v1",
+  "core": {
+   "case_index": 42,
+   "features": [
+    "income_k",
+    "debt_to_income",
+    "delinquencies_12m",
+    "tenure_years",
+    "utilisation"
+   ],
+   "input": [
+    51.30202600987028,
+    0.4957407901648148,
+    0.0,
+    17.415806111639863,
+    0.5549960183152518
+   ],
+   "weights": [
+    4.111146105124503,
+    -6.163103551374223,
+    -5.000166111192232,
+    2.1242992053284517,
+    -3.5075401918020104
+   ],
+   "bias": -0.04492415202256333,
+   "mean": [
+    70.27209476286198,
+    0.4042506925068286,
+    0.365,
+    9.971542062592953,
+    0.5098125032559018
+   ],
+   "scale": [
+    19.72791847806214,
+    0.1994689326497987,
+    0.6455811335533291,
+    5.922632357469922,
+    0.27642707038754094
+   ],
+   "contributions": [
+    -3.953216065573819,
+    -2.826820890356222,
+    2.8270042845581442,
+    2.6700702068228663,
+    -0.5733266096383907
+   ],
+   "logit": -1.9012132262099852,
+   "probability": 0.12997122271618003,
+   "decision": "approve",
+   "top_parameter": {
+    "feature": "income_k",
+    "weight_index": 0,
+    "contribution": -3.953216065573819
+   },
+   "intervention": {
+    "action": "zero weight[0] (income_k)",
+    "predicted_logit_shift": 3.953216065573819,
+    "observed_logit_shift": 3.9532160655738195,
+    "abs_error": 4.440892098500626e-16,
+    "tolerance": 1e-12,
+    "verdict": "PASS"
+   }
+  }
+ },
+ "envelope": {
+  "schema": "ultrasafe-decision-receipt-envelope/v1",
+  "payload_sha256": "49627edf61dd601d4eb1d9aa920a34ca54230910cde9cbb56fb0ff456bb4e2a1",
+  "signature": {
+   "alg": "Ed25519",
+   "sig_b64": "yG0P+lPT5FpcTyx4lpKC1SL/1Yk/KJXY5xvZQyiq+km2yJ8dNGg1o85781WIlVsxjsdPJ2Pghw9+PlwQOhMIBw==",
+   "public_key_b64": "PkOVv6IROycgnc18xVOx7Srg8Bf52BpgbyiEWXQJRhU="
+  }
+ }
+}
