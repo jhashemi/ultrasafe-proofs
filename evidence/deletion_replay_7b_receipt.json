@@ -1,0 +1,99 @@
+{
+ "schema": "ultrasafe-deletion-replay/v1",
+ "checkpoint": {
+  "repo": "jhashemi/fwsp-models",
+  "path": "qwen38fn/20260927-fixed/model.safetensors",
+  "checkpoint_sha256": "07ec8c101796056cacd4ca5019ba25d5254bae01de3e5021c28d53b5dcd3285a"
+ },
+ "edit_rule": {
+  "kind": "copy on write, seeded bf16 mantissa step",
+  "seed": 20261128,
+  "fraction_of_elements": 0.02,
+  "step": 0.00390625,
+  "targets": 6
+ },
+ "rows": [
+  {
+   "tensor": "model.language_model.layers.0.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "addcd8a3e960bc3c0090497f4266f87ce4a5ae85f9bcf58017927cbe414a7645",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "b39d7062a79562b66c8d2507da9cf4f5d35a1b73e24263149d5aa0f587953ce9",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "88d387991f5c0cb60d3987c7c6aa06e2338df80b1194ac3ecb9e28f466532ad9",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "4286af20fb75f2854f80ffd63a91e5e7bc42ec4bb506de2e8bbb665136cd9a54",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "544f57f57baa49de85494bdb9208c92ed1bc98b0c6c6b689953d21f87f86b6db",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "79533537ae3055eb9d5ac44a61c85ef5d722a444d64be7d6fc83801dc82be4fc",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "86bee248577f48456cb25739dcbf7e643255f07d8b91ee13b5792df5c5987d3d",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "59d0636ebfb5572a5f829de573d7d3d9f31dd0b0d17b901c2d2dbcfefe1b203c",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "30c2c5241f34646049fdf9b5ea7eaeb2b483c329421650f0e7215fa1e7d28559",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "611255d6b8d2d6f92c42044f71020d3e9ade76576b0be8cb0c76d523bf1a1f5a",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.experts.gate_up_proj",
+   "bytes": 65536000,
+   "elements_touched": 655360,
+   "base_sha256_matches_manifest": true,
+   "edited_sha256": "b11864886407ccac3164f47c3f8428ce633b7517cec1333ecc8e3826989228ef",
+   "edited_differs_from_base": true,
+   "deleted_sha256": "8c49609f9bdbcc458d6b42166ab138e99a7ab0b31f4b5082c8b520c00edad68f",
+   "deleted_equals_base": true,
+   "deleted_matches_manifest": true
+  }
+ ],
+ "tensors_touched": 3932160,
+ "bytes_edited": 393216000,
+ "store_written": false,
+ "behavioural_effect": "not measured at 7B: architecture requires its own model code for a forward pass; adapter scale result is separate",
+ "verdict": "PASS",
+ "elapsed_s": 18.5,
+ "ran_utc": "2026-11-28T23:16:40Z",
+ "envelope": {
+  "schema": "nebula-deletion-certificate-envelope-v1",
+  "payload_sha256": "24974b29ce651fd85ab90543e7579b19e928b33fab888c16f72ebe0522610ede",
+  "signature": {
+   "alg": "Ed25519",
+   "sig_b64": "hSoLJXoTM7xQem/31GnPDAR/LyfbjkZNEfpIVQW7qcDKx6LESQIkEGB+1aYmeCQRJJDkg1tZpBRzl3FDNUqtDg==",
+   "public_key_b64": "dX1rMtnWkJd9Vnm+w6lRNyPdM+1A0PStF2BBlgHnubA="
+  }
+ }
+}
